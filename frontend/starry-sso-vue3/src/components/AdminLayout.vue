@@ -39,7 +39,7 @@
                 <el-main id="starryContent" style="margin-left: 5px;">
                     <el-scrollbar>
                         <div style="margin-right: 8px;">
-                          <slot></slot>
+                          <router-view/>
                         </div>
                     </el-scrollbar>
                 </el-main>
