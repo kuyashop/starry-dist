@@ -4,7 +4,7 @@ import Login from "../views/Login";
 const routes = [
   {
     path: '/admin',
-    component: () => import(/* webpackChunkName: "AdminLayout" */ '../views/admin/AdminLayout.vue/index.js'),
+    component: () => import(/* webpackChunkName: "AdminLayout" */ '../components/AdminLayout.vue'),
     children: [
       {
         path: '',
